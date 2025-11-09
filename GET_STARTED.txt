@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     🎬 AI VIDEO GENERATION SYSTEM - GET STARTED NOW! 🎬     ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+QUICK START (3 STEPS):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣  SETUP (One-time)
+   Mac/Linux:  ./setup.sh
+   Windows:    setup.bat
+
+2️⃣  ADD API KEY
+   Edit .env file and add your OpenAI API key:
+   OPENAI_API_KEY=sk-your-key-here
+   
+   Get key: https://platform.openai.com/api-keys
+
+3️⃣  RUN IT!
+   Mac/Linux:  ./run.sh
+   Windows:    run.bat
+   
+   Or: python main.py --mode chat
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THAT'S IT! Then just chat:
+
+   You: I want to create an anime episode
+   
+   🤖 Assistant: That sounds great! Tell me more...
+   
+   You: generate
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NEED HELP?
+   • Read START_HERE.md for detailed guide
+   • Run: python test_setup.py to check setup
+   • Run: python demo.py to see a quick demo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+

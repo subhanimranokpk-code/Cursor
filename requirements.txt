@@ -1,0 +1,42 @@
+# Core dependencies
+openai>=1.0.0
+anthropic>=0.18.0
+pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Video processing
+opencv-python>=4.8.0
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+
+# Audio processing
+pydub>=0.25.1
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Image processing
+Pillow>=10.0.0
+imageio>=2.31.0
+
+# API and web
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+requests>=2.31.0
+
+# Utilities
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+loguru>=0.7.2
+
+# AI/ML
+torch>=2.1.0
+transformers>=4.35.0
+diffusers>=0.24.0
+
+# Planning and reasoning
+langchain>=0.1.0
+langchain-openai>=0.0.2
+

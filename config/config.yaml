@@ -1,0 +1,55 @@
+# AI Video Generation System Configuration
+
+# API Keys (set these in .env file or environment variables)
+api_keys:
+  openai: ${OPENAI_API_KEY}
+  anthropic: ${ANTHROPIC_API_KEY}
+  stability: ${STABILITY_API_KEY}
+  elevenlabs: ${ELEVENLABS_API_KEY}
+
+# Video Generation Settings
+video:
+  default_fps: 24
+  default_resolution: "1920x1080"
+  max_duration_minutes: 40
+  segment_length_seconds: 10
+  output_format: "mp4"
+  codec: "libx264"
+  quality: "high"
+
+# Story Generation Settings
+story:
+  max_episode_length_minutes: 40
+  scene_duration_seconds: 5
+  transition_duration_seconds: 1
+  default_style: "anime"
+  story_arc_planning: true
+
+# Image Generation Settings
+image:
+  default_resolution: "1920x1080"
+  style: "cinematic"
+  quality: "high"
+
+# Audio Generation Settings
+audio:
+  sample_rate: 44100
+  channels: 2
+  format: "wav"
+  background_music: true
+  sound_effects: true
+
+# Brain/Reasoning Settings
+brain:
+  model: "gpt-4-turbo"
+  temperature: 0.7
+  max_tokens: 4000
+  planning_depth: 3
+  enable_reasoning: true
+
+# Output Settings
+output:
+  base_directory: "./output"
+  organize_by_date: true
+  keep_intermediate_files: false
+
